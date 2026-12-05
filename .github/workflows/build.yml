@@ -1,0 +1,43 @@
+name: Build
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Mod bauen
+        run: |
+          chmod +x gradlew
+          ./gradlew build --no-daemon
+
+      - name: JAR als Artefakt hochladen
+        uses: actions/upload-artifact@v4
+        with:
+          name: nutellatsunami
+          path: build/libs/*.jar
+
+      - name: Release mit fertiger JAR erstellen
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: nutella-tsunami-build-${{ github.run_number }}
+          name: Nutella Tsunami (Build ${{ github.run_number }})
+          body: |
+            Fertige Mod fuer Minecraft 1.20.1 mit Forge 47.x.
+            Einfach die .jar herunterladen und in den mods-Ordner legen.
+          files: build/libs/*.jar
+          make_latest: true

@@ -1,0 +1,37 @@
+{
+  "tsunami_roar": {
+    "subtitle": "subtitles.nutellatsunami.tsunami_roar",
+    "sounds": [
+      {
+        "name": "nutellatsunami:tsunami_roar",
+        "stream": true
+      }
+    ]
+  },
+  "tsunami_rumble": {
+    "subtitle": "subtitles.nutellatsunami.tsunami_rumble",
+    "sounds": [
+      {
+        "name": "nutellatsunami:tsunami_rumble",
+        "stream": true
+      }
+    ]
+  },
+  "tsunami_crash": {
+    "subtitle": "subtitles.nutellatsunami.tsunami_crash",
+    "sounds": [
+      {
+        "name": "nutellatsunami:tsunami_crash",
+        "stream": true
+      }
+    ]
+  },
+  "nutella_splat": {
+    "subtitle": "subtitles.nutellatsunami.nutella_splat",
+    "sounds": [
+      "nutellatsunami:nutella_splat1",
+      "nutellatsunami:nutella_splat2",
+      "nutellatsunami:nutella_splat3"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "itemGroup.nutellatsunami": "Nutella Tsunami",
+  "item.nutellatsunami.nutella_bucket": "Nutella Bucket",
+  "block.nutellatsunami.nutella": "Nutella",
+  "block.nutellatsunami.nutella_layer": "Nutella Layer",
+  "fluid_type.nutellatsunami.nutella": "Nutella",
+  "entity.nutellatsunami.nutella_tsunami": "Nutella Tsunami",
+  "death.attack.nutellatsunami.tsunami": "%1$s was swallowed by a Nutella tsunami",
+  "death.attack.nutellatsunami.tsunami.player": "%1$s was swallowed by a Nutella tsunami while %2$s watched",
+  "subtitles.nutellatsunami.tsunami_roar": "Nutella wave roars",
+  "subtitles.nutellatsunami.tsunami_rumble": "The ground trembles",
+  "subtitles.nutellatsunami.tsunami_crash": "Wave crashes down",
+  "subtitles.nutellatsunami.nutella_splat": "Nutella splats",
+  "message.nutellatsunami.warning": "The ground trembles ... something brown is rising on the horizon!",
+  "title.nutellatsunami.title": "NUTELLA TSUNAMI!",
+  "title.nutellatsunami.subtitle": "Run to high ground – now!",
+  "commands.nutellatsunami.spawn": "A Nutella tsunami is building up (height %s, width %s, %s blocks away)",
+  "commands.nutellatsunami.stop": "Removed %s tsunami(s)",
+  "commands.nutellatsunami.failed": "The tsunami could not be created",
+  "commands.nutellatsunami.no_ocean": "No ocean nearby – the wave comes from where you are looking",
+  "commands.nutellatsunami.random.on": "Random tsunamis are ON (on average every %s days)",
+  "commands.nutellatsunami.random.off": "Random tsunamis are OFF"
+}

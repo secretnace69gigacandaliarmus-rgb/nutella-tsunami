@@ -1,0 +1,23 @@
+{
+  "itemGroup.nutellatsunami": "Nutella-Tsunami",
+  "item.nutellatsunami.nutella_bucket": "Nutella-Eimer",
+  "block.nutellatsunami.nutella": "Nutella",
+  "block.nutellatsunami.nutella_layer": "Nutella-Schicht",
+  "fluid_type.nutellatsunami.nutella": "Nutella",
+  "entity.nutellatsunami.nutella_tsunami": "Nutella-Tsunami",
+  "death.attack.nutellatsunami.tsunami": "%1$s wurde von einem Nutella-Tsunami verschluckt",
+  "death.attack.nutellatsunami.tsunami.player": "%1$s wurde von einem Nutella-Tsunami verschluckt, während %2$s zusah",
+  "subtitles.nutellatsunami.tsunami_roar": "Nutella-Flutwelle tost",
+  "subtitles.nutellatsunami.tsunami_rumble": "Die Erde bebt",
+  "subtitles.nutellatsunami.tsunami_crash": "Flutwelle schlägt ein",
+  "subtitles.nutellatsunami.nutella_splat": "Nutella klatscht",
+  "message.nutellatsunami.warning": "Die Erde bebt ... am Horizont türmt sich etwas Braunes auf!",
+  "title.nutellatsunami.title": "NUTELLA-TSUNAMI!",
+  "title.nutellatsunami.subtitle": "Lauf auf einen Berg – sofort!",
+  "commands.nutellatsunami.spawn": "Ein Nutella-Tsunami baut sich auf (Höhe %s, Breite %s, %s Blöcke entfernt)",
+  "commands.nutellatsunami.stop": "%s Tsunami(s) entfernt",
+  "commands.nutellatsunami.failed": "Der Tsunami konnte nicht erzeugt werden",
+  "commands.nutellatsunami.no_ocean": "Kein Ozean in der Nähe – die Welle kommt aus Blickrichtung",
+  "commands.nutellatsunami.random.on": "Zufällige Tsunamis sind AN (im Schnitt alle %s Tage)",
+  "commands.nutellatsunami.random.off": "Zufällige Tsunamis sind AUS"
+}
